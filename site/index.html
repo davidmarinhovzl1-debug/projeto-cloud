@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David Marinho | Cloud Computing</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+        }
+        header {
+            padding: 60px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #1e3a8a, #0f172a);
+        }
+        h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+            color: white;
+        }
+        h2 {
+            color: #60a5fa;
+        }
+        .version {
+            display: inline-block;
+            background: #166534;
+            color: white;
+            padding: 8px 18px;
+            border-radius: 20px;
+        }
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+        section {
+            background: #1e293b;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+        .step {
+            background: #0f172a;
+            border: 1px solid #3b82f6;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+        }
+        .arrow {
+            text-align: center;
+            color: #60a5fa;
+            padding: 8px;
+            font-size: 24px;
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <p>ISLA GAIA | CLOUD COMPUTING</p>
+    <h1>O meu projeto Cloud</h1>
+    <p>David Marinho | 22505843</p>
+    <span class="version">Versão v1.0</span>
+</header>
+
+<main>
+    <section>
+        <h2>Sobre o projeto</h2>
+        <p>Projeto prático de Cloud Computing dedicado
+        à implementação de uma aplicação web em
+        contentor Docker numa máquina virtual Azure.</p>
+    </section>
+
+    <section>
+        <h2>Arquitetura prevista</h2>
+
+        <div class="step">Navegador</div>
+        <div class="arrow">↓</div>
+
+        <div class="step">DNS - Subdomínio</div>
+        <div class="arrow">↓</div>
+
+        <div class="step">Firewall Azure - NSG</div>
+        <div class="arrow">↓</div>
+
+        <div class="step">Firewall Ubuntu - UFW</div>
+        <div class="arrow">↓</div>
+
+        <div class="step">Nginx - HTTPS (443)</div>
+        <div class="arrow">↓</div>
+
+        <div class="step">Docker - 127.0.0.1:8080</div>
+    </section>
+
+    <section>
+        <h2>Tecnologias do projeto</h2>
+        <p>Microsoft Azure | Ubuntu 24.04 LTS |
+        Docker | Docker Compose | Nginx |
+        Fail2ban | UFW | Let's Encrypt</p>
+    </section>
+</main>
+
+<footer>
+    David Marinho - 22505843 |
+    Cloud Computing 2026/2027
+</footer>
+
+</body>
+</html>
